@@ -36,7 +36,7 @@ export const projectGroups = [
         image: "/media/platinum-poster.jpg",
         video: "/Platinum.mov",
         videoMp4: "/media/platinum-preview.mp4",
-        link: "https://platinum-township.vercel.app/",
+        link: "https://platinum-township.oakshade-ai.com/",
       },
       {
         id: "solar-portfolio-cms",
