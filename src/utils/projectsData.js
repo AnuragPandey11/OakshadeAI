@@ -152,6 +152,8 @@ export const projectGroups = [
         description:
           "A hospitality site for handpicked stays across Uttarakhand — pool villas, riverside rooms, and forest hideaways presented with the warmth guests expect before they book.",
         image: "/media/bigbear-poster.jpg",
+        video: "/media/bigbear-preview.mp4",
+        videoMp4: "/media/bigbear-preview.mp4",
         link: "https://www.qintaraliving.com/",
       },
       {
@@ -161,6 +163,8 @@ export const projectGroups = [
         description:
           "A luxury safari site for private, tailor-made trips — tigers in Ranthambhore and leopards in Jawai and Jhalana, planned from Sawai Madhopur and built to turn browsing into an itinerary enquiry.",
         image: "/media/cattour-poster.jpg",
+        video: "/media/cattour-preview.mp4",
+        videoMp4: "/media/cattour-preview.mp4",
         link: "https://big-cat-mauve.vercel.app/",
       },
       {
