@@ -22,6 +22,20 @@
 
 const DEV_STATUS = "In development & testing phase";
 
+// Listed under two tabs (Featured + Web & Mobile); the /work grid dedupes by id.
+const knocknock = {
+  id: "knocknock",
+  title: "KnocKnock",
+  category: "SaaS Platform",
+  blurb:
+    "Multi-tenant visitor and gate management for high-rises, villa communities, malls and IT parks.",
+  description:
+    "Guards log visitors at the gate and residents approve or reject from a push notification, with the guard's screen updating in real time. Time-limited PIN and QR passes let expected guests straight through, and an admin console manages the property tree, live occupancy and announcements, with strict township isolation and an immutable audit trail.",
+  meta: "Mobile app + admin web console",
+  image: "/media/knocknock-poster.jpg",
+  status: DEV_STATUS,
+};
+
 export const projectGroups = [
   {
     id: "featured",
@@ -61,6 +75,7 @@ export const projectGroups = [
         videoMp4: "/media/crm-preview.mp4",
         link: "https://crm.oakshade-ai.com/",
       },
+      knocknock,
       {
         id: "kayo-physio",
         title: "Kayo Physio",
@@ -71,8 +86,7 @@ export const projectGroups = [
         image: "/media/kayo-poster.jpg",
         video: "/kayo-video.mp4",
         videoMp4: "/kayo-video.mp4",
-        link: "https://kayo-physio.vercel.app/",
-        status: DEV_STATUS,
+        link: "https://www.kayophysio.com/",
       },
     ],
   },
@@ -80,6 +94,7 @@ export const projectGroups = [
     id: "web-mobile",
     label: "Web & Mobile",
     entries: [
+      knocknock,
       {
         id: "kayo-physio",
         title: "Kayo Physio",
@@ -90,8 +105,7 @@ export const projectGroups = [
         image: "/media/kayo-poster.jpg",
         video: "/kayo-video.mp4",
         videoMp4: "/kayo-video.mp4",
-        link: "https://kayo-physio.vercel.app/",
-        status: DEV_STATUS,
+        link: "https://www.kayophysio.com/",
       },
       {
         id: "medhya-design-studio",
@@ -103,18 +117,6 @@ export const projectGroups = [
         video: "/Medhya.mov",
         videoMp4: "/media/medhya-preview.mp4",
         link: "https://medhya-design-studio-five.vercel.app/",
-        status: DEV_STATUS,
-      },
-      {
-        id: "sehatbuddy",
-        title: "SehatBuddy",
-        category: "Web & Mobile App",
-        description:
-          "A healthcare companion that brings appointments, records, and day-to-day health tracking into one simple experience across web and mobile.",
-        meta: "Also available on the Play Store and the App Store",
-        image:
-          "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1600&auto=format&fit=crop",
-        link: "https://www.sehatbuddy.in/",
       },
       {
         id: "complete-waterproofing",
@@ -142,18 +144,24 @@ export const projectGroups = [
         video: "/Jungle.mov",
         videoMp4: "/media/jungle-preview.mp4",
         link: "https://the-real-jungle-project.vercel.app/",
-        status: DEV_STATUS,
       },
       {
-        id: "qintara-living",
-        title: "Qintara Living",
+        id: "big-bear-stays",
+        title: "The Big Bear Stays",
         category: "Travel & Hospitality",
         description:
-          "A hospitality brand site for a premium stay experience — rooms, amenities, and enquiries presented with the polish guests expect before they book.",
-        image: "/media/qintara-poster.jpg",
-        video: "/Qintara.mov",
-        videoMp4: "/media/qintara-preview.mp4",
+          "A hospitality site for handpicked stays across Uttarakhand — pool villas, riverside rooms, and forest hideaways presented with the warmth guests expect before they book.",
+        image: "/media/bigbear-poster.jpg",
         link: "https://www.qintaraliving.com/",
+      },
+      {
+        id: "cat-tour-and-travels",
+        title: "Cat Tour And Travels",
+        category: "Travel & Hospitality",
+        description:
+          "A luxury safari site for private, tailor-made trips — tigers in Ranthambhore and leopards in Jawai and Jhalana, planned from Sawai Madhopur and built to turn browsing into an itinerary enquiry.",
+        image: "/media/cattour-poster.jpg",
+        link: "https://big-cat-mauve.vercel.app/",
       },
       {
         id: "tour-my-holiday",
@@ -177,16 +185,6 @@ export const projectGroups = [
         videoMp4: "/media/jagirdars-preview.mp4",
         link: "https://the-jagirdars.vercel.app/",
         status: DEV_STATUS,
-      },
-      {
-        id: "aum-tourism",
-        title: "Aum Tourism",
-        category: "Travel & Hospitality",
-        description:
-          "A tour operator site that turns packages, itineraries, and destinations into something travellers can browse and enquire about in minutes.",
-        image:
-          "https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1600&auto=format&fit=crop",
-        link: "https://aumtourism.in/",
       },
     ],
   },
