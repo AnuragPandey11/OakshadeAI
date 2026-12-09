@@ -48,7 +48,7 @@ export const projectGroups = [
         description:
           "An immersive virtual walkthrough of a residential township — 360° panoramic views and interactive scene exploration that let buyers tour the development before a brick is laid.",
         image: "/media/platinum-poster.jpg",
-        video: "/Platinum.mov",
+        video: "/media/platinum-preview.mp4",
         videoMp4: "/media/platinum-preview.mp4",
         link: "https://platinum-township.oakshade-ai.com/",
       },
@@ -71,7 +71,7 @@ export const projectGroups = [
         description:
           "Our own customer relationship platform — leads, pipelines, and client conversations in one place, built to keep growing teams organised without the enterprise bloat.",
         image: "/media/crm-poster.jpg",
-        video: "/CRM.mov",
+        video: "/media/crm-preview.mp4",
         videoMp4: "/media/crm-preview.mp4",
         link: "https://crm.oakshade-ai.com/",
       },
